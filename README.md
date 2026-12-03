@@ -2,7 +2,7 @@
 
 ## Description
 
-This github repository contains the analysis code used in "A reference map of CDK-cyclin dependencies across human cancers" published in bioRxiv:
+This github repository contains the analysis code used in "A reference map of CDK-cyclin dependencies across human cancers" published in Cell Reports:
 
 Link:
 
