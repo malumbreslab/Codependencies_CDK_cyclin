@@ -58,7 +58,7 @@ We provide an interactive web application to classify new samples according to t
 |---|---|---|
 | DepMap Public 25Q3 (metadata, transcriptomics, CRISPR gene effect, copy number, mutations) | DepMap Portal (Broad Institute, 2025) | [depmap.org/portal](https://depmap.org/portal/) |
 | PRISM Repurposing 19Q4 | DepMap Portal; Corsello et al., 2020 | [depmap.org/portal](https://depmap.org/portal/) |
-| TCGA-BRCA | The Cancer Genome Atlas Program | dbGaP: [phs000178](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000178); [GDC portal](https://portal.gdc.cancer.gov) |
+| TCGA | The Cancer Genome Atlas Program | [TCGA](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000178); [GDC portal](https://portal.gdc.cancer.gov) |
 | Palbociclib-resistant ER+ breast cancer cells, RNA-seq | Lypova et al. | GEO: [GSE130437](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130437) |
 | Palbociclib-resistant HR+ breast cancer models, RNA-seq | Navarro-Yepes et al. | GEO: [GSE222367](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222367) |
 | CDK4/6i-resistant ER+ breast cancer cells, RNA-seq | De Angelis et al. | GEO: [GSE150997](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150997) |
