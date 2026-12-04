@@ -9,8 +9,6 @@
   <a href="LINK_TO_PAPER"><img src="https://img.shields.io/badge/Paper-Cell%20Reports-0b5394?style=for-the-badge" alt="Paper"></a>
   <a href="https://malumbreslab.org/cdk-cyclin-classifier/"><img src="https://img.shields.io/badge/Web%20app-CDK--cyclin%20classifier-2e7d32?style=for-the-badge" alt="Web classifier"></a>
   <a href="https://depmap.org/portal/"><img src="https://img.shields.io/badge/Data-DepMap%2025Q3-6a1b9a?style=for-the-badge" alt="DepMap"></a>
-  <img src="https://img.shields.io/badge/R-%E2%89%A5%204.x-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
 
 ---
