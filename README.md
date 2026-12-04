@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="LINK_TO_PAPER"><img src="https://img.shields.io/badge/Paper-Cell%20Reports-0b5394?style=for-the-badge" alt="Paper"></a>
-  <a href="LINK_TO_WEB_CLASSIFIER"><img src="https://img.shields.io/badge/Web%20app-CDK--cyclin%20classifier-2e7d32?style=for-the-badge" alt="Web classifier"></a>
+  <a href="https://malumbreslab.org/cdk-cyclin-classifier/"><img src="https://img.shields.io/badge/Web%20app-CDK--cyclin%20classifier-2e7d32?style=for-the-badge" alt="Web classifier"></a>
   <a href="https://depmap.org/portal/"><img src="https://img.shields.io/badge/Data-DepMap%2025Q3-6a1b9a?style=for-the-badge" alt="DepMap"></a>
   <img src="https://img.shields.io/badge/R-%E2%89%A5%204.x-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -29,7 +29,7 @@ This atlas provides a resource to stratify CDK–cyclin vulnerabilities and nomi
 We provide an interactive web application to classify new samples according to their CDK–cyclin dependency profile using the expression-based classifier described in the paper.
 
 <p align="center">
-  <a href="LINK_TO_WEB_CLASSIFIER"><b>➡️ Open the CDK–cyclin dependency classifier</b></a>
+  <a href="https://malumbreslab.org/cdk-cyclin-classifier/"><b>➡️ Open the CDK–cyclin dependency classifier</b></a>
 </p>
 
 **What it does**
@@ -54,12 +54,15 @@ We provide an interactive web application to classify new samples according to t
 
 ## Data
 
-| Dataset | Source | Release |
+| Dataset | Source | Identifier / access |
 |---|---|---|
-| Metadata, transcriptomics, gene effect (CRISPR), copy number, mutations | [DepMap](https://depmap.org/portal/) (Broad Institute, 2025) | 25Q3 |
-| PRISM drug sensitivity screening | [DepMap PRISM](https://depmap.org/portal/prism/) (Corsello et al., 2020) | 19Q4 |
-| Pan-cancer validation | TCGA | — |
-| Breast cancer validation | GEO (GSE datasets) | — |
+| DepMap Public 25Q3 (metadata, transcriptomics, CRISPR gene effect, copy number, mutations) | DepMap Portal (Broad Institute, 2025) | [depmap.org/portal](https://depmap.org/portal/) |
+| PRISM Repurposing 19Q4 | DepMap Portal; Corsello et al., 2020 | [depmap.org/portal](https://depmap.org/portal/) |
+| TCGA-BRCA | The Cancer Genome Atlas Program | dbGaP: [phs000178](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000178); [GDC portal](https://portal.gdc.cancer.gov) |
+| Palbociclib-resistant ER+ breast cancer cells, RNA-seq | Lypova et al. | GEO: [GSE130437](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130437) |
+| Palbociclib-resistant HR+ breast cancer models, RNA-seq | Navarro-Yepes et al. | GEO: [GSE222367](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222367) |
+| CDK4/6i-resistant ER+ breast cancer cells, RNA-seq | De Angelis et al. | GEO: [GSE150997](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150997) |
+| HR+/HER2− metastatic breast cancer under CDK4/6i, scRNA-seq | Luo et al. | GEO: [GSE262288](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262288) |
 
 All data needed to evaluate the conclusions in the paper are present in the paper and/or the Supplementary Materials.
 
