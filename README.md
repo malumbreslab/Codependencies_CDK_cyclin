@@ -22,7 +22,7 @@ This atlas provides a resource to stratify CDK–cyclin vulnerabilities and nomi
 
 - 📄 **Full text (Cell Press):** [cell.com/cell-reports/fulltext/S2211-1247(26)01537-8](https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01537-8)
 - 📄 **ScienceDirect:** [S2211124726015378](https://www.sciencedirect.com/science/article/pii/S2211124726015378)
-- 🗓️ Received April 7, 2026 · Revised October 26, 2026 · Accepted November 23, 2026 · Published online December 7, 2026
+- 🗓️ Published online December 7, 2026
 
 <!-- Optional: add a graphical abstract or summary figure -->
 <!-- <p align="center"><img src="figures/graphical_abstract.png" width="700"></p> -->
