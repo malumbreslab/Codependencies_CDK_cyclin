@@ -121,7 +121,7 @@ If you use this code, the atlas or the web classifier, please cite:
 ```bibtex
 @article{SanchezBelmonte2026,
   title   = {A reference map of CDK--cyclin dependencies across human cancers},
-  author  = {S{\'a}nchez-Belmonte, Agust{\'i}n and Malumbres, Marcos},
+  author  = {S{\'a}nchez-Belmonte, Agust{\'I}n, Perez, Alexis P. and Malumbres, Marcos},
   journal = {Cell Reports},
   volume  = {45},
   number  = {12},
