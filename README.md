@@ -1,15 +1,18 @@
 <div align="center">
+
 # Codependencies_CDK_Cyclin
 
-###A reference map of CDK–cyclin dependencies across human cancers</b><br>
-  <i>Cell Reports 45(12), 118458 (2026)</i>
+### A reference map of CDK–cyclin dependencies across human cancers
+
+<i>Cell Reports 45(12), 118458 (2026)</i>
 
 <p align="center">
   <a href="https://doi.org/10.1016/j.celrep.2026.118458"><img src="https://img.shields.io/badge/Paper-Cell%20Reports-0b5394?style=for-the-badge" alt="Paper"></a>
   <a href="https://doi.org/10.1016/j.celrep.2026.118458"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.celrep.2026.118458-blue?style=for-the-badge" alt="DOI"></a>
   <a href="https://malumbreslab.org/cdk-cyclin-classifier/"><img src="https://img.shields.io/badge/Web%20app-CDK--cyclin%20classifier-2e7d32?style=for-the-badge" alt="Web classifier"></a>
   <a href="https://depmap.org/portal/"><img src="https://img.shields.io/badge/Data-DepMap%2025Q3-6a1b9a?style=for-the-badge" alt="DepMap"></a>
-  
+</p>
+
 </div>
 
 ---
