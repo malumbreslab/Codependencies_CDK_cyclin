@@ -135,14 +135,12 @@ If you use this code, the atlas or the web classifier, please cite:
 }
 ```
 
-## License
-
-The article is published open access under a [Creative Commons Attribution–NonCommercial (CC BY-NC 4.0)](http://creativecommons.org/licenses/by-nc/4.0/) license. <!-- Add the license for this code repository if different -->
 
 ## Authors
 
+All scripts in this repository were developed by:
+
 - **Agustín Sánchez-Belmonte**
-- **Alexis P. Pérez**
 - **Marcos Malumbres**
 
 ## Contact
