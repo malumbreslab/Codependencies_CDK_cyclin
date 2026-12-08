@@ -58,7 +58,7 @@ We provide an interactive web application to classify new samples according to t
 - [Authors](#authors)
 - [Contact](#contact)
 
-## Data
+## 📊 Data
 
 | Dataset | Source | Identifier / access |
 |---|---|---|
@@ -72,7 +72,7 @@ We provide an interactive web application to classify new samples according to t
 
 All data needed to evaluate the conclusions in the paper are present in the [paper](https://doi.org/10.1016/j.celrep.2026.118458) and/or its Supplemental Information.
 
-## Repository structure
+## 🗂️ Repository structure
 
 ```
 Codependencies_CDK_Cyclin/
@@ -88,7 +88,7 @@ Codependencies_CDK_Cyclin/
 └── README.md
 ```
 
-## Scripts
+## 📂 Scripts
 
 Scripts are numbered in the order they should be run.
 
@@ -115,7 +115,7 @@ git clone https://github.com/USER/Codependencies_CDK_Cyclin.git
 cd Codependencies_CDK_Cyclin
 ```
 
-## Citation
+## 📝 Citation
 
 If you use this code, the atlas or the web classifier, please cite:
 
@@ -136,7 +136,7 @@ If you use this code, the atlas or the web classifier, please cite:
 ```
 
 
-## Authors
+## 👥 Authors
 
 All scripts in this repository were developed by:
 
