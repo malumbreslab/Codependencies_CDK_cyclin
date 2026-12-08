@@ -1,10 +1,8 @@
 <div align="center">
 # Codependencies_CDK_Cyclin
 
-<p align="center">
-  <b>A reference map of CDK–cyclin dependencies across human cancers</b><br>
+###A reference map of CDK–cyclin dependencies across human cancers</b><br>
   <i>Cell Reports 45(12), 118458 (2026)</i>
-</p>
 
 <p align="center">
   <a href="https://doi.org/10.1016/j.celrep.2026.118458"><img src="https://img.shields.io/badge/Paper-Cell%20Reports-0b5394?style=for-the-badge" alt="Paper"></a>
