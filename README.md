@@ -119,7 +119,7 @@ cd Codependencies_CDK_Cyclin
 
 If you use this code, the atlas or the web classifier, please cite:
 
-> Sánchez-Belmonte A, Alexis P. Pérez, Malumbres M. A reference map of CDK–cyclin dependencies across human cancers. *Cell Reports* **45**(12), 118458 (2026). https://doi.org/10.1016/j.celrep.2026.118458
+> Sánchez-Belmonte A, P. Pérez A, Malumbres M. A reference map of CDK–cyclin dependencies across human cancers. *Cell Reports* **45**(12), 118458 (2026). https://doi.org/10.1016/j.celrep.2026.118458
 
 ```bibtex
 @article{SanchezBelmonte2026,
